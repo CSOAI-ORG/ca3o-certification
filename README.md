@@ -1,3 +1,5 @@
+> **Doctrine Notice:** Neither **CSOAI Ltd** (`councilof.ai`) nor **MEOK AI Labs** (`meok.ai`) is a certification or accreditation body. Any Legacy 'CA3O' terminology in this archive refers strictly to internal readiness evaluation (**measurement, not certification**).
+
 # Ca3O Certification
 
 [![MEOK AI Labs](https://img.shields.io/badge/MEOK-AI%20Labs-667eea)](https://meok.ai)
